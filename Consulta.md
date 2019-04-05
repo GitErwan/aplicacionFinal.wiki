@@ -1,6 +1,3 @@
-
-## CONSULTA
-
 #### GET CONSULTAS
 
 Devuelve todas las consultas
