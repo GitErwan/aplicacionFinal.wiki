@@ -1,5 +1,3 @@
-##  MÉDICO
-
 #### GET MEDICOS
 
 Devuelve todos los medicos
@@ -7,6 +5,8 @@ Devuelve todos los medicos
 ```
 GET: localhost:3000/medico
 ```
+
+***
 
 #### POST MEDICO
 
@@ -20,14 +20,16 @@ Datos necesarios:
 * password: { type: String, required },
 * email: { type: String, required }, 
 * telefono: { type: String, required }, 
-* baja: { type: Boolean }, 
+* baja: { type: Boolean }, // False automáticamente
 * especialidad: { type: String, required, enum: especialidades }, // Tiene unas especialidades obligatorias para meter
-* npacientesasignados: { type: Number, required, default: 0 }, 
-* rol: { type: String, required, enum: rolMedico }, // Tiene unos roles obligatorias para meter
+* npacientesasignados: { type: Number, required, default: 0 }, // 0 Automáticamente
+* rol: { type: String, required, enum: rolMedico }, // Tiene unos roles obligatorias para meter (Administrador o Médico)
 
 ```
 POST: localhost:3000/medico
 ```
+
+***
 
 #### PUT MEDICO
 
@@ -36,6 +38,8 @@ Actualiza un medico con un id
 ```
 PUT: localhost:3000/medico/:id
 ```
+
+***
 
 #### DELETE PACIENTE
 
