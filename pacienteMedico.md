@@ -6,6 +6,8 @@ Devuelve todas las relación de los pacientes con los médicos
 GET: localhost:3000/pacienteMedico
 ```
 
+***
+
 #### GET PACIENTEMEDICO CON IDPACIENTE
 
 Devuelve las relaciones de un paciente con los médicos de todas las especialidades
@@ -14,6 +16,8 @@ Devuelve las relaciones de un paciente con los médicos de todas las especialida
 GET: localhost:3000/pacienteMedico/:id
 ```
 
+***
+
 #### POST PACIENTEMEDICO
 
 Crea la relación entre paciente y médico
@@ -21,6 +25,14 @@ Crea la relación entre paciente y médico
 ```
 POST: localhost:3000/pacienteMedico/:id
 ```
+
+Datos necesarios:
+
+* id_medico: { type:String, ref: 'medico', required },
+* id_paciente:{ type:SString, ref: 'paciente', required },
+* descripionActual: { type: String },
+
+***
 
 #### PUT PACIENTEMEDICO
 
