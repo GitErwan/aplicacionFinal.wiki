@@ -7,6 +7,8 @@ Devuelve todos los pacientes
 GET: localhost:3000/paciente
 ```
 
+***
+
 #### GET PACIENTE
 
 Devuelve un sólo paciente haciendo la búsqueda por su id
@@ -14,6 +16,8 @@ Devuelve un sólo paciente haciendo la búsqueda por su id
 ```
 GET: localhost:3000/paciente/:id
 ```
+
+***
 
 #### POST PACIENTE
 
@@ -30,12 +34,14 @@ Datos necesarios:
 * email: { type: String, required }, 
 * telefono: { type: String, required }, 
 * direccion: { type: String, required }, 
-* tarjeta_sanitaria: { type: String, unique: true, required }, 
-* baja: { type: Boolean }, 
+* tarjeta_sanitaria: { type: String, unique: true, required }, // Se crea auntomáticamente
+* baja: { type: Boolean }, // False Automáticamente
 
 ```
 POST: localhost:3000/paciente
 ```
+
+***
 
 #### PUT PACIENTE
 
@@ -44,6 +50,8 @@ Actualiza un paciente con un id
 ```
 PUT: localhost:3000/paciente/:id
 ```
+
+***
 
 #### BAJA PACIENTE
 
@@ -56,6 +64,8 @@ Resta a médico el número de pacientes asignados (todas las especialidades)
 ```
 PUT: localhost:3000/paciente/baja/:id
 ```
+
+***
 
 #### DELETE PACIENTE
 
