@@ -1,0 +1,1 @@
+Esta es la wiki de la api, aquí están todas las funciones necesarias para poder acceder a los datos
