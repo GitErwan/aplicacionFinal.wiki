@@ -1,6 +1,4 @@
 
-## PACIENTE
-
 #### GET PACIENTES
 
 Devuelve todos los pacientes
