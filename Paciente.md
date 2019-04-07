@@ -55,6 +55,8 @@ PUT: localhost:3000/paciente/:id
 
 #### BAJA PACIENTE
 
+La baja del paciente se hace con el dni
+
 Cambiar baja del paciente a true
 
 Pone consultas a canceladas
