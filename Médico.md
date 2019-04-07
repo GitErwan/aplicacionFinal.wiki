@@ -1,3 +1,13 @@
+#### GET ESPECIALIDADES
+
+ Devuelve todas las especialidades médicas
+
+```
+GET: localhost:3000/medico/especialidades
+```
+
+***
+
 #### GET MEDICOS
 
 Devuelve todos los medicos
