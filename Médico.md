@@ -51,6 +51,22 @@ PUT: localhost:3000/medico/:id
 
 ***
 
+#### BAJA MEDICO
+
+Pongo al médico en baja
+
+Recojo todos los ids de los médicos de esa especialidad menos la dada de baja y los ordeno de menor a mayor según la cantidad de consultas que tienen asignadas
+
+modifico las consultas para añadirselas al médico con menos consultas
+
+Si hay consultas que no se asignan quedan pendientes de asignar (Hacer manualmente)
+
+```
+PUT: localhost:3000/medico/baja/:id
+```
+
+***
+
 #### DELETE PACIENTE
 
 ESTA FUNCIÓN NO SE USA, AUNQUE EXISTA ESTÁ COMENTADA, PORQUE NO QUEREMOS BORRAR MEDICOS, SOLO DARLOS DE BAJA
